@@ -18,7 +18,7 @@ Below I have added my PCB final design for my individual speaker subsystem. Ther
 ![BBoard](WhatsApp%20Image%202026-11-25%20at%2011.05.18%20AM.jpeg)
 
 ## Figure 1.2 _PCB board before population_
-![beforepopulationpcb](.png)
+![beforepopulationpcb](blankPCB.jpeg)
 
 ## Figure 1.3 _Front layout of PCB_
 ![PCB](PCBUPDATEDFRONT.png)
