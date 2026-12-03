@@ -16,7 +16,7 @@ The 9V 3A power supply provides the power for my subsystem. The 5V regulator con
 This block diagram shows my individual subsystem set up that includes the PIC18F57Q43 Curiosity Nano, transistor circuitry, a speaker, the connection to my teammate Logan's subsystem and more. 
 
 
-![diagram](FINALindblock304.png)
+![diagram](NEWFINALindblock304.png)
 
 
 
