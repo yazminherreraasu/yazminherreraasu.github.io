@@ -3,14 +3,13 @@ title: Power Budget
 ---
 
 ## Overview
-A power budget was done  as it was very useful in allowing me to estimate the amount of power my subsystem needs to work. I started off my listing the major components used in my subsystem. I listed each components supply voltage and maximum current the component can consume. We were advised to add a 25% safety margin as a buffer to allow a bit more current capability
-to the subsystem. 
-
-
+A power budget was done  as it was very useful in allowing me to estimate the amount of power my subsystem needs to work. I started off my listing the major components used in my subsystem. I listed each components supply voltage and maximum current the component can consume. We were advised to add a 25% safety margin as a buffer to allow a bit more current capability to the subsystem. 
 
 <br>
 
+_Note_: No changes were made to this power budget.
 
+<br>
 
  **Table 1.0 : Yazmin Herrera Subsystem Power Budget** <br>
 
