@@ -9,7 +9,10 @@ tags:
 
 ## Overview 
 
-Below I have added my PCB final design for my individual speaker subsystem. There were no changes made here.
+Below I have added my PCB final design before and after manufacturing and soldering for my individual speaker subsystem.
+<br>
+
+_Note:_ No were no changes made to the PCB.
 
 ## Figure 1.0 _Final PCB Front_
 ![FBoard](WhatsApp%20Image%202026-11-25%20at%2011.05.07%20AM.jpeg)
