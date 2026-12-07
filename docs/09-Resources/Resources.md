@@ -10,4 +10,4 @@ The final MPLabX code zip file download is available [*here*](Ind_Speaker_Subsys
 
 <br>
 
-_Note_: no CAD files were used for this project subsystem.
+_Note_: no CAD files were used for any 3D printed parts for this project subsystem.
