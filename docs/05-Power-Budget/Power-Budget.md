@@ -23,7 +23,7 @@ From the prepared Power Budget, I found that the total estimated current with th
 1000mA capacity for the 5V voltage regulator chosen for this subsystem. 
 
 <br>
-After having built the PCB board and powering it up, the power budget was extremely helpful in helping avoid any possible issues with current or voltage. My fuse did no break, and had no shorting issues, or powering issues, thankfully because of referencing back to the power budget.
+After having built the PCB board and powering it up, the power budget was extremely helpful in helping avoid any possible issues with current or voltage. My fuse did no break, and had no shorting issues, or powering issues thankfully, a major reason because of referencing back to the power budget.
 
 ## Resources
 
