@@ -42,3 +42,9 @@ For all the sections:
 [Block Diagram](01-Block-Diagram/Block-Diagram.md)
 
 [PCB](06-PCB/PCB.md)
+
+[Hardware V2](07-HardwareV2/hardware2.0.md)
+
+[Microcontroller Code](08-MicrocontrollerCode/microcontrollerpage.md)
+
+[Resources](09-Resources/Resources.md)
