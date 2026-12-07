@@ -30,7 +30,7 @@ The final major components I used with the Microchip PIC18F57Q43 are: the LM7805
 | RD3 | Debug red LED | Digital output |
 | RD4 | Speaker on/off button 2 | Digital input |
 | RB2 | Logan's board connector | Digital signal |
-| GND | Connector 1, pin 8 | Common ground |
+| GND | Connector 1, pin 8 | Common Ground |
 
 <br>
 
