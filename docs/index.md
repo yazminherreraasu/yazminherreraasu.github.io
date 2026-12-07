@@ -43,7 +43,7 @@ For all the sections:
 
 [PCB](06-PCB/PCB.md)
 
-[Hardware V2](07-%20HardwareV2/hardware2.0.md)
+[Hardware V2](07-%20HardwareV2/hardwarev2.0.md)
 
 [Microcontroller Code](08-Microcontroller%20Code/microcontrollerpage.md)
 
