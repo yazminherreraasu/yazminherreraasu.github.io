@@ -9,7 +9,7 @@ tags:
 
 ## Overview 
 
-Below I have added my PCB final design before and after manufacturing and soldering for my individual speaker subsystem.
+Below I have added images of my PCB final design process before and after manufacturing and soldering for my individual speaker subsystem.
 <br>
 
 _Note:_ No were no changes made to the PCB.
